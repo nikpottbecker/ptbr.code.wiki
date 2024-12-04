@@ -7,4 +7,4 @@
 ### 🚀 Lokales Setup
 1. **Repository klonen:**
    ```bash
-   git clone https://github.com/<DeinBenutzername>/PTBR.code.git
+   git clone https://github.com/nikpottbecker/PTBR.code.git
